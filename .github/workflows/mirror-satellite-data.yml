@@ -53,7 +53,13 @@ jobs:
 
     steps:
       - name: Check out
-        uses: actions/checkout@v6
+        #  Pinned to a COMMIT, not to the moving [v6] tag. A tag can be repointed at
+        #  different code by whoever controls the action's repository; a commit cannot.
+        #  This is the only third-party code that runs in this job, and it runs with
+        #  [contents: write]. To move it on deliberately, read the SHA of the tag you
+        #  want and edit it here ::
+        #    curl -s https://api.github.com/repos/actions/checkout/git/ref/tags/v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803  #  v6
 
       - name: Fetch and validate
         run: python3 scripts/mirror_fetch.py

@@ -4,6 +4,10 @@
 #  Republishes CelesTrak's visual satellite group for My_Map, once per 2-hour update cycle.
 #  This job is the only thing that talks to CelesTrak; the app talks to GitHub Pages.
 #
+#  [261204] GP data is now fetched as OMM JSON, not TLE :: CelesTrak stopped serving 6-digit
+#  catalog numbers in the TLE format on 2026-07-11 and drops those objects silently. SATCAT is
+#  no longer pulled every cycle either — see the header of scripts/mirror_fetch.py.
+#
 #  ONE-TIME SETUP
 #
 #    1. Create a public repository and push this file, scripts/mirror_fetch.py and README.md.
@@ -15,7 +19,7 @@
 #    4. Actions -> Mirror satellite data -> Run workflow, to populate docs/ immediately rather
 #       than waiting for the first scheduled run.
 #    5. Point the app at the published files:
-#         SatelliteCatalog.mirrorURL           https://jimsbeam.github.io/my-map-satellite-mirror/visual.tle
+#         SatelliteCatalog.mirrorURL           https://jimsbeam.github.io/my-map-satellite-mirror/visual.json
 #         SatelliteReferenceCatalog.sourceURL  https://jimsbeam.github.io/my-map-satellite-mirror/satcat-visual.csv
 #
 #  GOTCHA WORTH KNOWING

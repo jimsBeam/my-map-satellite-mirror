@@ -1,6 +1,9 @@
 {
-  "data_changed_at": "2026-12-04T11:06:03Z",
-  "visual_object_count": 155,
-  "satcat_rows_published": 155,
+  "data_changed_at": "2026-12-04T17:36:33Z",
+  "satcat_fetched_at": "2026-12-04T17:36:33Z",
+  "visual_object_count": 156,
+  "six_digit_object_count": 1,
+  "satcat_rows_published": 156,
+  "gp_format": "omm-json",
   "source": "CelesTrak (https://celestrak.org) \u2014 data derived from US Space Force / Space-Track.org, republished with citation"
 }
